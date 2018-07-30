@@ -1,7 +1,11 @@
 # 武器史
 
 * [A Brief Visual History of Weapons](https://www.youtube.com/watch?v=chWOqVqQTa0)
-* [歷史is・武器史・EP022・殺人數量最多的熱兵器｜Channel 486](https://www.youtube.com/watch?v=mbb30QHtJBo)
+* [歷史is・武器史・EP022・殺人數量最多的熱兵器｜Channel 486](https://www.youtube.com/watch?v=mbb30QHtJBo) -- 槍
+* [歷史is・武器史・EP021・英格蘭長弓逆襲貴族｜Channel 486](https://www.youtube.com/watch?v=fADf-KC1s-g&list=PLgkRoLoJz22JfwIJMm5wZJx6MhI8-dTB8&index=4) -- 英格蘭長弓
+* [歷史is・武器史・EP20・中國第五大發明｜Channel 486](https://www.youtube.com/watch?v=fADf-KC1s-g&list=PLgkRoLoJz22JfwIJMm5wZJx6MhI8-dTB8&index=4) -- 馬鐙
+* []() -- 
+
 
 ## 遠古時代
 
