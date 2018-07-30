@@ -1,6 +1,7 @@
 # 武器史
 
 * [A Brief Visual History of Weapons](https://www.youtube.com/watch?v=chWOqVqQTa0)
+* [歷史is・武器史・EP022・殺人數量最多的熱兵器｜Channel 486](https://www.youtube.com/watch?v=mbb30QHtJBo)
 
 ## 遠古時代
 
