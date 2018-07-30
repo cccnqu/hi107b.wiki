@@ -49,6 +49,7 @@
   * [滑膛槍砲](https://zh.wikipedia.org/wiki/%E5%89%8D%E8%86%9B%E6%9E%AA)
 * [手槍](https://zh.wikipedia.org/wiki/%E6%89%8B%E6%A7%8D)
 * [機槍](https://zh.wikipedia.org/wiki/%E6%9C%BA%E6%9E%AA)
+  * [衝鋒鎗](https://zh.wikipedia.org/wiki/%E5%86%B2%E9%94%8B%E6%9E%AA) -- 手提機槍
 * [火炮](https://zh.wikipedia.org/wiki/%E5%A4%A7%E7%A0%B2)
 * [坦克](https://zh.wikipedia.org/wiki/%E5%9D%A6%E5%85%8B)
 * [戰鬥機](https://zh.wikipedia.org/wiki/%E6%88%98%E6%96%97%E6%9C%BA)
