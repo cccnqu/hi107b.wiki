@@ -30,6 +30,10 @@
 
 ## 槍
 
+* 一次大戰: 衝鋒槍
+  * https://www.youtube.com/watch?v=jBucQySxIrg&list=PLgw-r156hiU6MQdewR-zKZ6ZO1IBXxDmv&index=2
+
+世界上第一款衝鋒鎗式設計是第一次世界大戰時協約國義大利於1915年推出的維勒·帕洛沙（Villar-Perosa，簡稱VP或FIAT Mod.1915）航空機槍，採用雙槍管設計，發射9毫米格利森蒂手槍子彈，裝有兩腳架但沒有槍托，射速超過每分鐘1500發，但因為是固定在飛機上而非單兵攜帶所以不被一些人看成是真正意義上的衝鋒鎗。一戰末期，VP機槍的設計被貝瑞塔公司改成單管直接裝上了木質槍托，變成了OVP衝鋒鎗，之後又進一步改造成了配有25發彈容量彈匣、射速每分鐘900發的貝瑞塔1918式衝鋒鎗。緊隨其後，德國人也推出了發射9×19mm魯格彈的MP18伯格曼衝鋒鎗，從此德語中一直使用「Maschinenpistole」（機關手槍）一詞來形容衝鋒鎗。英文的「submachine gun」一詞則來自於同一時期美軍陸軍准將約翰·T·湯普森（John Taliaferro Thompson）在1918年設計的湯普森衝鋒鎗（Thompson submachine gun）。
 
 ## 船
 
