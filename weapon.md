@@ -12,6 +12,8 @@
 
 ## 鐵器
 
+* 十八般兵器：「刀、槍、劍、戟、棍、棒、槊、钂、斧、鉞、鏟、耙、鞭、鐧、錘、叉、戈、矛」
+
 ## 刀劍
 
 ## 火藥
@@ -29,6 +31,7 @@
 
 ## 飛機
 
+* [軍事技術與裝備](https://zh.wikipedia.org/wiki/%E5%86%9B%E4%BA%8B%E6%8A%80%E6%9C%AF%E4%B8%8E%E8%A3%85%E5%A4%87)
 * [武器](https://zh.wikipedia.org/wiki/%E6%AD%A6%E5%99%A8)
 * [步槍](https://zh.wikipedia.org/wiki/%E6%AD%A5%E6%9E%AA)
   * [前膛槍](https://zh.wikipedia.org/wiki/%E5%89%8D%E8%86%9B%E6%9E%AA)
@@ -44,6 +47,7 @@
 * [戰艦](https://zh.wikipedia.org/wiki/%E6%88%B0%E8%89%A6)
   * 木質軍艦不容易被實心彈擊沉
   * 1870年，單脹式發動機在軍艦上應用。1873年服役的英國蹂躪號（HMS Devastation）乃史上第一艘不使用風帆，完全蒸汽動力的主力軍艦，排水量達9180噸。1885年，三脹式發動機在軍艦上應用。1860年代到1890年代，英國皇家海軍一直使用火管鍋爐產生蒸汽（將熱管道穿過密閉水容器），1890年後開始使用蒸汽壓強更高的水管鍋爐（加熱裝水管道），燃料是煤。1870年代，蒸汽裝甲戰艦已有相當發展。
+  * 在二戰中，航空母艦和潛艦才是海戰的主要艦種，戰艦逐漸淪為次要角色。
 * [手槍](https://zh.wikipedia.org/wiki/%E6%89%8B%E6%A7%8D)
 * [手槍](https://zh.wikipedia.org/wiki/%E6%89%8B%E6%A7%8D)
 * [手槍](https://zh.wikipedia.org/wiki/%E6%89%8B%E6%A7%8D)
