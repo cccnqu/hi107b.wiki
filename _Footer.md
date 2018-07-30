@@ -1,1 +1,1 @@
-本書修改自維基百科，使用 [創作共用 姓名標示-相同方式分享 3.0 協議](https://zh.wikipedia.org/zh-hant/Wikipedia%3ACC_BY-SA_3.0%E5%8D%8F%E8%AE%AE%E6%96%87%E6%9C%AC) 授權。
+作者：陳鍾誠。 本書修改自維基百科，使用 [創作共用 姓名標示-相同方式分享 3.0 協議](https://zh.wikipedia.org/zh-hant/Wikipedia%3ACC_BY-SA_3.0%E5%8D%8F%E8%AE%AE%E6%96%87%E6%9C%AC) 授權。
