@@ -6,6 +6,9 @@
   * [歷史is・武器史・EP021・英格蘭長弓逆襲貴族｜Channel 486](https://www.youtube.com/watch?v=fADf-KC1s-g&list=PLgkRoLoJz22JfwIJMm5wZJx6MhI8-dTB8&index=4) -- 英格蘭長弓
   * [歷史is・武器史・EP20・中國第五大發明｜Channel 486](https://www.youtube.com/watch?v=fADf-KC1s-g&list=PLgkRoLoJz22JfwIJMm5wZJx6MhI8-dTB8&index=4) -- 馬鐙
   * [歷史is・武器史・EP19・五十步笑百步的由來｜Channel 486](https://www.youtube.com/watch?v=wO50qfQYsjI&index=6&list=PLgkRoLoJz22JfwIJMm5wZJx6MhI8-dTB8) -- 戰車
+* [二十世紀震驚世界的發明](https://www.youtube.com/playlist?list=PLgw-r156hiU6MQdewR-zKZ6ZO1IBXxDmv)
+* [金錢的故事](https://www.youtube.com/watch?v=VjCgZj69Poo)
+* [央視大型紀錄片《貨幣》](https://www.youtube.com/playlist?list=PLHyxCxERp8m2u97qrDTSt7N0Xk1lcIbM5)
 
 ## 遠古時代
 
