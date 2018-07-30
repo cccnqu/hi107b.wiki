@@ -26,6 +26,7 @@
 
 ![地球的植被分布](https://upload.wikimedia.org/wikipedia/commons/7/7b/Vegetation-no-legend.PNG)
 
+![地球的植被分布](image/plantMap.png)
 
 源自於歐洲的《工業革命》，形塑了整個現代世界，所以在探討世界史的時候，經常採用以《歐洲》為中心的角度。
 
