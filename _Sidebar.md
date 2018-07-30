@@ -10,6 +10,7 @@
   * [未來史](future)
 
 * [科技史](technology)
+  * [地理](geography)
   * [貨幣](money)
   * [武器](weapon)
   * [醫學與疾病](medical)
