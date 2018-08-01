@@ -6,7 +6,7 @@
   * [歷史is・武器史・EP021・英格蘭長弓逆襲貴族｜Channel 486](https://www.youtube.com/watch?v=fADf-KC1s-g&list=PLgkRoLoJz22JfwIJMm5wZJx6MhI8-dTB8&index=4) -- 英格蘭長弓
   * [歷史is・武器史・EP20・中國第五大發明｜Channel 486](https://www.youtube.com/watch?v=fADf-KC1s-g&list=PLgkRoLoJz22JfwIJMm5wZJx6MhI8-dTB8&index=4) -- 馬鐙
   * [歷史is・武器史・EP19・五十步笑百步的由來｜Channel 486](https://www.youtube.com/watch?v=wO50qfQYsjI&index=6&list=PLgkRoLoJz22JfwIJMm5wZJx6MhI8-dTB8) -- 戰車
-
+* [罗辑思维 100 武器的进化](https://www.youtube.com/watch?v=Y9ML6beLMuc)
 
 ## 遠古時代
 
